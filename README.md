@@ -75,7 +75,7 @@ These templates are intentionally dependency-light so you can open them anywhere
 
 ```
 JakDEvTemplates/
-├── templates/          ← 26 standalone HTML template files
+├── templates/          ← 29 standalone HTML template files
 └── images/             ← Preview thumbnails (.webp)
 ```
 
